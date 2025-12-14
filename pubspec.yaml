@@ -39,6 +39,7 @@ flutter:
 
   assets:
     - assets/jomato_logo.png
+    - assets/bg.png
     - assets/cpu-resnet50_traced_jamota.pt
     - assets/labels.txt
 
